@@ -1,0 +1,13 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\A.MADHAV\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "python.analysis.extraPaths": [
+        "d:\\iit 1\\part1-eda"
+    ],
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "jupyter.kernels.filter": [],
+    "notebook.defaultFormatter": "ms-python.python",
+    "[python]": {
+        "editor.formatOnSave": false
+    }
+}

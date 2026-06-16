@@ -1,0 +1,6 @@
+Dataset,Rows,Columns,Mem_MB,Null_cells
+customers,2400,9,0.94,4187
+orders,10009,10,2.3,80
+tickets,1921,8,0.51,0
+web_events,2400,10,0.31,0
+churn_labels,2400,4,0.31,0

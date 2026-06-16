@@ -1,0 +1,19 @@
+Dataset,Check,Column,Severity,Count,Pct,Description,Recommendation
+churn_labels,leakage_risk,churn_next_60d,CRITICAL,2400,100.0,'churn_next_60d' in 'churn_labels' is the target label or is derived from the target window,NEVER use 'churn_next_60d' as a model input feature — this is target leakage
+churn_labels,leakage_risk,snapshot_date,CRITICAL,2400,100.0,'snapshot_date' in 'churn_labels' is the target label or is derived from the target window,NEVER use 'snapshot_date' as a model input feature — this is target leakage
+churn_labels,leakage_risk,split,CRITICAL,2400,100.0,'split' in 'churn_labels' is the target label or is derived from the target window,NEVER use 'split' as a model input feature — this is target leakage
+customers,missing_values,loyalty_tier,CRITICAL,1386,57.75,1386 nulls (57.8%) in 'loyalty_tier',Investigate nullability of 'loyalty_tier'; consider imputation or a missing-indicator flag
+customers,missing_values,marketing_consent,CRITICAL,2400,100.0,2400 nulls (100.0%) in 'marketing_consent',Investigate nullability of 'marketing_consent'; consider imputation or a missing-indicator flag
+rfm_snapshot,leakage_risk,churn_next_60d,CRITICAL,2400,100.0,'churn_next_60d' in 'rfm_snapshot' is the target label or is derived from the target window,NEVER use 'churn_next_60d' as a model input feature — this is target leakage
+rfm_snapshot,missing_values,loyalty_tier,CRITICAL,1386,57.75,1386 nulls (57.8%) in 'loyalty_tier',Investigate nullability of 'loyalty_tier'; consider imputation or a missing-indicator flag
+rfm_snapshot,missing_values,marketing_consent,CRITICAL,2400,100.0,2400 nulls (100.0%) in 'marketing_consent',Investigate nullability of 'marketing_consent'; consider imputation or a missing-indicator flag
+customers,missing_values,skin_type,HIGH,401,16.71,401 nulls (16.7%) in 'skin_type',Investigate nullability of 'skin_type'; consider imputation or a missing-indicator flag
+orders,outliers,gross_amount,HIGH,536,5.36,536 outliers (5.4%) in 'gross_amount' [IQR fence: -279.0 – 1619.3],Apply log1p transform or P99 cap before modelling
+tickets,outliers,sentiment_score,HIGH,360,18.74,360 outliers (18.7%) in 'sentiment_score' [IQR fence: 0.0 – 0.0],Apply log1p transform or P99 cap before modelling
+orders,outliers,discount_pct,MEDIUM,47,0.47,47 outliers (0.5%) in 'discount_pct' [IQR fence: -0.1 – 0.6],Apply log1p transform or P99 cap before modelling
+orders,outliers,delivery_days,MEDIUM,3,0.03,3 outliers (0.0%) in 'delivery_days' [IQR fence: -1.5 – 10.5],Apply log1p transform or P99 cap before modelling
+orders,outliers,quantity,MEDIUM,247,2.47,247 outliers (2.5%) in 'quantity' [IQR fence: -0.5 – 3.5],Apply log1p transform or P99 cap before modelling
+tickets,outliers,resolution_hours,MEDIUM,9,0.47,9 outliers (0.5%) in 'resolution_hours' [IQR fence: -15.9 – 64.9],Apply log1p transform or P99 cap before modelling
+web_events,outliers,sessions_30d,MEDIUM,27,1.12,27 outliers (1.1%) in 'sessions_30d' [IQR fence: -7.0 – 17.0],Apply log1p transform or P99 cap before modelling
+web_events,outliers,product_views_30d,MEDIUM,46,1.92,46 outliers (1.9%) in 'product_views_30d' [IQR fence: -33.5 – 74.5],Apply log1p transform or P99 cap before modelling
+orders,missing_values,rating,LOW,80,0.8,80 nulls (0.8%) in 'rating',Investigate nullability of 'rating'; consider imputation or a missing-indicator flag
